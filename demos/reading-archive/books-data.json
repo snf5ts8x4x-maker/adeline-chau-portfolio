@@ -1,0 +1,81 @@
+{
+  "data": {
+    "books": [
+      {
+        "id": 2,
+        "title": "Circe",
+        "author": "Madeline Miller",
+        "status": "reading",
+        "startDate": "2026-12-19",
+        "finishDate": null,
+        "rating": null,
+        "review": "",
+        "coverUrl": "./media/book-2-cover.jpg",
+        "summary": "（無劇透簡介）瑟西（Circe）是太陽神赫利俄斯（Helios）的女兒，卻沒有繼承父親耀眼的神力，在諸神之間一直被輕視。當她發現自己擁有巫術——能將凡人變成怪物、令眾神畏懼的力量——宙斯將她放逐到荒島埃埃亞（Aiaia）。在孤島上，她磨練藥草與咒語，與野獸為伴，也迎來一位又一位傳說中的訪客，包括代達洛斯、美狄亞與奧德修斯。Madeline Miller 以瑟西的第一人稱重述希臘神話，寫一個被神與男人輕看的女子，如何在放逐與孤獨之中，一步步奪回自己的聲音與命運。",
+        "songTitle": "",
+        "songArtist": "",
+        "songLink": "",
+        "songNote": "",
+        "readingPlace": "",
+        "readingSituation": "",
+        "thoughts": "",
+        "illustrations": {
+          "cover": "./media/book-2-cover.webp",
+          "summary": "./media/book-2-summary.webp",
+          "song": null,
+          "place": null,
+          "end": null
+        },
+        "reflections": []
+      },
+      {
+        "id": 1,
+        "title": "The Song of Achilles",
+        "author": "Madeline Miller",
+        "status": "finished",
+        "startDate": "2026-12-14",
+        "finishDate": "2026-12-18",
+        "rating": 4,
+        "review": "I loved it—so beautiful it nearly brought me to tears, and its sorrow still glows softly long after the last page.",
+        "coverUrl": "./media/book-1-cover.png",
+        "summary": "（無劇透簡介）英雄時代的希臘。少年王子帕特羅克洛斯（Patroclus）因一場意外被放逐到佛提亞（Phthia）國王珀琉斯的宮廷，在那裏遇見王子阿基里斯（Achilles）——國王與海之女神忒提斯（Thetis）之子，自小被視為注定不凡的人。兩個性格迥異的少年成為摯友，感情在成長、習武與學醫的日子裏慢慢變得更深，卻一直受到忒提斯的反對。當海倫被帶往特洛伊、希臘諸王集結出征，阿基里斯為了榮耀與命運踏上戰場，帕特羅克洛斯也選擇跟隨。這是 Madeline Miller 以帕特羅克洛斯視角重述《伊利亞德》與特洛伊戰爭的故事，寫的不只是戰爭與英雄，更是愛、忠誠、榮耀與命運之間的拉扯。",
+        "songTitle": "Another love",
+        "songArtist": "Tom odell",
+        "songLink": "",
+        "songNote": "The beat of “Another Love” fell like distant war drums, carrying me into the dust and parting of Troy.",
+        "readingPlace": "On the MTR to and from Quarry Bay",
+        "readingSituation": "I read it on the MTR to and from Quarry Bay, swaying between home and work with tired eyes, while Troy burned quietly in my hands.",
+        "thoughts": "",
+        "illustrations": {
+          "cover": "./media/book-1-cover.webp",
+          "summary": "./media/book-1-summary.webp",
+          "song": "./media/book-1-song.webp",
+          "place": "./media/book-1-place.webp",
+          "end": "./media/book-1-end.webp"
+        },
+        "reflections": [
+          {
+            "id": 1,
+            "question": "如果人生能被寫成一首歌，你希望別人從中聽見什麼，又希望哪些部分不必被公開述說？",
+            "answer": "Sing me truly: a daughter who would lay down her life for her family, a heart that aches only for what it has chosen to love, and a hunger that labours without rest for nearly all the world can give; but bury the last verse with me—the winter in my blood, and an Achillean pride that looks down, will not bend to sorry, and lets every counsel fall unheard."
+          },
+          {
+            "id": 2,
+            "question": "當忠於一個人與忠於自己的判斷出現衝突時，你會用什麼原則來決定先後？",
+            "answer": "My compass is not the certainty of my own standards, which have led me astray before, but the good they might do in another’s hands; if my truth can shelter them, I will offer it like a lantern, and if it cannot, I will set it down in silence and follow where their heart has chosen to go."
+          },
+          {
+            "id": 3,
+            "question": "你如何定義「榮耀」：它比較接近外界的肯定、內心的安穩，還是其他意思？為什麼？",
+            "answer": "Glory, in the end, is not the laurel the world lays upon your name, for even gold leaf falls; it is the quiet peace of inhabiting your own brief moment wholly, and finding, while it lasts, that it is enough."
+          },
+          {
+            "id": 4,
+            "question": "面對看似無法改變的命運或限制時，你認為個人的選擇還能發揮什麼作用？",
+            "answer": "When fate will not bend, I will walk the road it has laid beneath my feet—not in surrender, but until my heart learns to make peace with where it leads."
+          }
+        ]
+      }
+    ]
+  }
+}

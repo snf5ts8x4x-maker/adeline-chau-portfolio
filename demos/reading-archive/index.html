@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>紫月神殿 — Editorial Reading Archive</title>
+    <script>
+      /* Local read-only snapshot shim so 紫月神殿 runs 100% offline with zero external links */
+      (function () {
+        var origFetch = window.fetch.bind(window);
+        var booksPromise = null;
+        function loadBooks() {
+          if (!booksPromise) {
+            booksPromise = origFetch("./books-data.json").then(function (r) {
+              return r.json();
+            });
+          }
+          return booksPromise;
+        }
+        window.fetch = function (input, init) {
+          var url = typeof input === "string" ? input : (input && input.url) || "";
+          if (/\/actions(?:\?|$)/.test(url) || url === "./actions") {
+            var body = {};
+            try {
+              body = JSON.parse((init && init.body) || "{}");
+            } catch (_) {}
+            if (body.action === "listBooks") {
+              return loadBooks().then(function (payload) {
+                return new Response(JSON.stringify(payload), {
+                  status: 200,
+                  headers: { "Content-Type": "application/json" }
+                });
+              });
+            }
+            return Promise.resolve(
+              new Response(
+                JSON.stringify({ error: "Read-only portfolio preview — browsing & page flipping enabled." }),
+                { status: 200, headers: { "Content-Type": "application/json" } }
+              )
+            );
+          }
+          return origFetch(input, init);
+        };
+      })();
+    </script>
+    <link rel="stylesheet" crossorigin href="./assets/index-rwerk25f.css" />
+    <script type="module" crossorigin src="./assets/index-bgensqkt.js"></script>
+  </head>
+  <body>
+    <div data-generated-space-root=""></div>
+  </body>
+</html>
