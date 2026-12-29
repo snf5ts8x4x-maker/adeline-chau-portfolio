@@ -80,9 +80,17 @@ a{text-decoration:none}
 .hudLinkAccent:hover{color:var(--accent)}
 
 /* ---------- bottom walk controls ---------- */
-#walkControls{
+#walkDock{
   position:absolute;z-index:30;right:28px;
   bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  display:flex;align-items:center;gap:14px;
+}
+.walkHint{
+  font-size:var(--t-sm);font-weight:500;color:var(--muted);
+  text-shadow:0 1px 12px rgba(0,0,0,.85);white-space:nowrap;
+  pointer-events:none;
+}
+#walkControls{
   display:flex;align-items:stretch;border:1px solid var(--line-strong);
   border-radius:4px;overflow:hidden;background:rgba(5,11,22,.8);
   backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
@@ -137,6 +145,14 @@ a{text-decoration:none}
   margin:18px auto 26px;text-shadow:0 2px 18px rgba(0,0,0,.9);
 }
 .heroActions{display:flex;align-items:center;gap:22px;justify-content:center;flex-wrap:wrap}
+.scrollHint{
+  margin:22px 0 0;font-size:var(--t-sm);font-weight:500;color:var(--muted);
+  letter-spacing:.04em;text-shadow:0 2px 14px rgba(0,0,0,.9);
+  display:inline-flex;align-items:center;gap:10px;
+}
+.scrollHint::before{
+  content:"";width:1px;height:16px;background:var(--accent);opacity:.85;
+}
 .primaryBtn{
   pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;
   min-height:44px;padding:0 24px;border-radius:4px;
@@ -477,7 +493,8 @@ body.no-gl #fbClose{display:none}
   .hudBrand{font-size:1.25rem}
   #wingTag,#anchorDoor,#rail{display:none}
   .hudLinks{gap:14px}
-  #walkControls{right:16px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  #walkDock{right:16px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));gap:10px}
+  .walkHint{font-size:0.75rem}
   .caption{
     left:14px!important;right:14px!important;width:auto;top:auto;
     bottom:calc(68px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
