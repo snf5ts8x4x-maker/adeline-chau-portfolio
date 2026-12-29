@@ -39,7 +39,8 @@
     '<div class="heroActions">' +
       '<button id="walkBtn" class="primaryBtn" type="button">Walk in</button>' +
       '<button class="textAction" type="button" data-gallery="all">Open AI Portfolio</button>' +
-    "</div>",
+    "</div>" +
+    '<p class="scrollHint" aria-hidden="true">Scroll to walk</p>',
     "", 0, "panel-0"
   );
 
