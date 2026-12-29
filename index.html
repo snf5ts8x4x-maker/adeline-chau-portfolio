@@ -38,9 +38,12 @@
       </nav>
     </header>
 
-    <div id="walkControls" role="group" aria-label="Walk the corridor">
-      <button id="stepBack" type="button" aria-label="Walk back">Back</button>
-      <button id="stepFwd" type="button" aria-label="Walk forward">Walk forward</button>
+    <div id="walkDock">
+      <span class="walkHint" aria-hidden="true">Scroll to walk</span>
+      <div id="walkControls" role="group" aria-label="Walk the corridor">
+        <button id="stepBack" type="button" aria-label="Walk back">Back</button>
+        <button id="stepFwd" type="button" aria-label="Walk forward">Walk forward</button>
+      </div>
     </div>
     <nav id="rail" aria-label="Corridor stops"></nav>
   </div>
