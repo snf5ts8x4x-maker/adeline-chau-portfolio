@@ -222,7 +222,7 @@ window.SHOWCASE = {
       chrome: "reading-archive/index.html",
       img: "assets/images/reading-archive-demo.gif",
       category: "Illustrated Reading Sanctuary · Live Interactive App",
-      title: "紫月神殿 — Editorial Reading Archive",
+      title: "Editorial Reading Archive",
       summary: "A Greek-mythology reading sanctuary with a rotating daily deity calendar, frosted bookshelf, and tactile 3D 5-page illustrated picture-book spreads for every title.",
       objective: "Turn personal reading logs into lasting illustrated keepsakes uniting book covers, bespoke watercolor art, reading-spot memories, and soundtracks.",
       features: [
